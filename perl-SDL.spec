@@ -3,10 +3,10 @@
 Summary:	Wrapper around the cross platform Simple DirectMedia Layer game library
 Name:		perl-SDL
 Version:	2.548
-Release:	5
+Release:	6
 License:	LGPLv2.1+
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/SDL
 Source0:	http://search.cpan.org/CPAN/authors/id/F/FR/FROGGS/%{modname}-%{version}.tar.gz
 Patch1:		SDL-2.548-Adapt-to-perl-5.37.1.patch
 Patch2:		SDL-2.548-Fix-implicit-declaration-of-_calc_offset.patch
